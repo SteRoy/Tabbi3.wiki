@@ -9,5 +9,5 @@ A randomly generated sequence of bytes (then converted to hex string) that secur
 
 
 **Optional**
-* DEVELOPMENT
+* DEVELOPMENT [TRUE/FALSE]
 Enables development environment features such as disabling HTTPS enforcement.
